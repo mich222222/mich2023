@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Philippine Calendar 2023</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <style>
+    body { background:#f8f9fa; font-family: Arial, Helvetica, sans-serif; }
+    h1 { text-align:center; margin:24px 0; }
+    .month { background:#fff; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,.06); padding:16px; margin-bottom:28px; }
+    .month h2 { text-align:center; margin-bottom:10px; }
+    .days-header .day, .row .day, .row .empty-day {
+      border:1px solid #e5e7eb; padding:10px; text-align:center; border-radius:6px; background:transparent;
+    }
+    .days-header { background:#eef2f7; font-weight:700; border-radius:8px; margin:0; }
+    .calendar .row { margin:0; }
+    .day.holiday { background:#ffebee; color:#b00020; font-weight:700; }
+    .day.holiday a { color:inherit; text-decoration:none; display:block; width:100%; height:100%; }
+    .legend { background:#ffffff; border-radius:12px; padding:16px; box-shadow:0 4px 10px rgba(0,0,0,.06); }
+    .note { font-size:.95rem; color:#6b7280; text-align:center; margin-bottom:18px; }
+    /* Make table/rows responsive on small screens */
+    @media (max-width: 767px) {
+      .month { padding:12px; }
+      .days-header .day, .row .day, .row .empty-day { padding:8px; font-size:.95rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Philippine Calendar 2023</h1>
+    <!-- =================== JANUARY =================== -->
+    <div class="month">
+      <h2>January 2023</h2>
+      <div class="calendar">
+        <div class="days-header row g-1">
+          <div class="col day">Sun</div><div class="col day">Mon</div><div class="col day">Tue</div>
+          <div class="col day">Wed</div><div class="col day">Thu</div><div class="col day">Fri</div><div class="col day">Sat</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day holiday"><a href="hol-newyear.html" title="New Year’s Day (Jan 1, 2023)">1</a></div>
+          <div class="col day">2</div><div class="col day">3</div><div class="col day">4</div>
+          <div class="col day">5</div><div class="col day">6</div><div class="col day">7</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">8</div><div class="col day">9</div><div class="col day">10</div>
+          <div class="col day">11</div><div class="col day">12</div><div class="col day">13</div><div class="col day">14</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">15</div><div class="col day">16</div><div class="col day">17</div>
+          <div class="col day">18</div><div class="col day">19</div><div class="col day">20</div><div class="col day">21</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">22</div><div class="col day">23</div><div class="col day">24</div>
+          <div class="col day">25</div><div class="col day">26</div><div class="col day">27</div><div class="col day">28</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">29</div><div class="col day">30</div><div class="col day">31</div>
+          <div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================== FEBRUARY =================== -->
+    <div class="month">
+      <h2>February 2023</h2>
+      <div class="calendar">
+        <div class="days-header row g-1">
+          <div class="col day">Sun</div><div class="col day">Mon</div><div class="col day">Tue</div>
+          <div class="col day">Wed</div><div class="col day">Thu</div><div class="col day">Fri</div><div class="col day">Sat</div>
+        </div>
+        <div class="row g-1">
+          <div class="col empty-day"></div><div class="col empty-day"></div><div class="col day">1</div>
+          <div class="col day">2</div><div class="col day">3</div><div class="col day">4</div><div class="col day">5</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">6</div><div class="col day">7</div><div class="col day">8</div>
+          <div class="col day">9</div><div class="col day">10</div><div class="col day">11</div>
+          <div class="col day holiday"><a href="hol-edsa.html" title="EDSA People Power Revolution Anniversary">12</a></div>
+          <div class="modal fade" id="edsaModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">EDSA People Power - Feb 25, 2023</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body text-center">
+        <img src="https://i.ibb.co/JnmR2kL/edsa.jpg" class="img-fluid rounded mb-3" alt="EDSA">
+        <p>The EDSA People Power Revolution of 1986 restored democracy in the Philippines. It was a peaceful protest that became a global symbol of freedom.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+        </div>
+        <div class="row g-1">
+          <div class="col day">13</div><div class="col day">14</div><div class="col day">15</div>
+          <div class="col day">16</div><div class="col day">17</div><div class="col day">18</div><div class="col day">19</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">20</div><div class="col day">21</div><div class="col day">22</div>
+          <div class="col day">23</div><div class="col day">24</div><div class="col day">25</div><div class="col day">26</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">27</div><div class="col day">28</div><div class="col empty-day"></div>
+          <div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================== MARCH =================== -->
+    <div class="month">
+      <h2>March 2023</h2>
+      <div class="calendar">
+        <div class="days-header row g-1">
+          <div class="col day">Sun</div><div class="col day">Mon</div><div class="col day">Tue</div>
+          <div class="col day">Wed</div><div class="col day">Thu</div><div class="col day">Fri</div><div class="col day">Sat</div>
+        </div>
+        <div class="row g-1">
+          <div class="col empty-day"></div><div class="col empty-day"></div><div class="col day">1</div>
+          <div class="col day">2</div><div class="col day">3</div><div class="col day">4</div><div class="col day">5</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">6</div><div class="col day">7</div><div class="col day">8</div>
+          <div class="col day">9</div><div class="col day">10</div><div class="col day">11</div><div class="col day">12</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">13</div><div class="col day">14</div><div class="col day">15</div>
+          <div class="col day">16</div><div class="col day">17</div><div class="col day">18</div><div class="col day">19</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">20</div><div class="col day">21</div><div class="col day">22</div>
+          <div class="col day">23</div><div class="col day">24</div><div class="col day">25</div><div class="col day">26</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">27</div><div class="col day">28</div><div class="col day">29</div>
+          <div class="col day">30</div><div class="col day">31</div><div class="col empty-day"></div><div class="col empty-day"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================== APRIL =================== -->
+    <div class="month">
+      <h2>April 2023</h2>
+      <div class="calendar">
+        <div class="days-header row g-1">
+          <div class="col day">Sun</div><div class="col day">Mon</div><div class="col day">Tue</div>
+          <div class="col day">Wed</div><div class="col day">Thu</div><div class="col day">Fri</div><div class="col day">Sat</div>
+        </div>
+        <div class="row g-1">
+          <div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div>
+          <div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div><div class="col day">1</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">2</div><div class="col day">3</div><div class="col day">4</div><div class="col day">5</div>
+          <div class="col day holiday"><a href="hol-maundy.html" title="Maundy Thursday (Apr 6, 2023)">6</a></div>
+          <div class="col day holiday"><a href="hol-goodfriday.html" title="Good Friday (Apr 7, 2023)">7</a></div>
+          <div class="col day">8</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">9</div>
+          <div class="col day holiday"><a href="hol-valor.html" title="Araw ng Kagitingan (Observed Apr 10, 2023)">10</a></div>
+          <div class="col day">11</div><div class="col day">12</div><div class="col day">13</div><div class="col day">14</div><div class="col day">15</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">16</div><div class="col day">17</div><div class="col day">18</div>
+          <div class="col day">19</div><div class="col day">20</div><div class="col day">21</div><div class="col day">22</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">23</div><div class="col day">24</div><div class="col day">25</div>
+          <div class="col day">26</div><div class="col day">27</div><div class="col day">28</div><div class="col day">29</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">30</div><div class="col empty-day"></div><div class="col empty-day"></div>
+          <div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================== MAY =================== -->
+    <div class="month">
+      <h2>May 2023</h2>
+      <div class="calendar">
+        <div class="days-header row g-1">
+          <div class="col day">Sun</div><div class="col day">Mon</div><div class="col day">Tue</div>
+          <div class="col day">Wed</div><div class="col day">Thu</div><div class="col day">Fri</div><div class="col day">Sat</div>
+        </div>
+        <div class="row g-1">
+          <div class="col empty-day"></div>
+          <div class="col day holiday"><a href="hol-labor.html" title="Labor Day (May 1, 2023)">1</a></div>
+          <div class="col day">2</div><div class="col day">3</div><div class="col day">4</div><div class="col day">5</div><div class="col day">6</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">7</div><div class="col day">8</div><div class="col day">9</div>
+          <div class="col day">10</div><div class="col day">11</div><div class="col day">12</div><div class="col day">13</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">14</div><div class="col day">15</div><div class="col day">16</div>
+          <div class="col day">17</div><div class="col day">18</div><div class="col day">19</div><div class="col day">20</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">21</div><div class="col day">22</div><div class="col day">23</div>
+          <div class="col day">24</div><div class="col day">25</div><div class="col day">26</div><div class="col day">27</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">28</div><div class="col day">29</div><div class="col day">30</div>
+          <div class="col day">31</div><div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================== JUNE =================== -->
+    <div class="month">
+      <h2>June 2023</h2>
+      <div class="calendar">
+        <div class="days-header row g-1">
+          <div class="col day">Sun</div><div class="col day">Mon</div><div class="col day">Tue</div>
+          <div class="col day">Wed</div><div class="col day">Thu</div><div class="col day">Fri</div><div class="col day">Sat</div>
+        </div>
+        <div class="row g-1">
+          <div class="col empty-day"></div><div class="col empty-day"></div><div class="col day">1</div>
+          <div class="col day">2</div><div class="col day">3</div><div class="col day">4</div><div class="col day">5</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">6</div><div class="col day">7</div><div class="col day">8</div>
+          <div class="col day">9</div><div class="col day">10</div><div class="col day">11</div>
+          <div class="col day holiday"><a href="hol-independence.html" title="Independence Day (Jun 12, 2023)">12</a></div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">13</div><div class="col day">14</div><div class="col day">15</div>
+          <div class="col day">16</div><div class="col day">17</div><div class="col day">18</div><div class="col day">19</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">20</div><div class="col day">21</div><div class="col day">22</div>
+          <div class="col day">23</div><div class="col day">24</div><div class="col day">25</div><div class="col day">26</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">27</div><div class="col day">28</div><div class="col day">29</div>
+          <div class="col day">30</div><div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================== JULY =================== -->
+    <div class="month">
+      <h2>July 2023</h2>
+      <div class="calendar">
+        <div class="days-header row g-1">
+          <div class="col day">Sun</div><div class="col day">Mon</div><div class="col day">Tue</div>
+          <div class="col day">Wed</div><div class="col day">Thu</div><div class="col day">Fri</div><div class="col day">Sat</div>
+        </div>
+        <div class="row g-1">
+          <div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div>
+          <div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div><div class="col day">1</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">2</div><div class="col day">3</div><div class="col day">4</div>
+          <div class="col day">5</div><div class="col day">6</div><div class="col day">7</div><div class="col day">8</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">9</div><div class="col day">10</div><div class="col day">11</div>
+          <div class="col day">12</div><div class="col day">13</div><div class="col day">14</div><div class="col day">15</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">16</div><div class="col day">17</div><div class="col day">18</div>
+          <div class="col day">19</div><div class="col day">20</div><div class="col day">21</div><div class="col day">22</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">23</div><div class="col day">24</div><div class="col day">25</div>
+          <div class="col day">26</div><div class="col day">27</div><div class="col day">28</div><div class="col day">29</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">30</div><div class="col day">31</div><div class="col empty-day"></div>
+          <div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================== AUGUST =================== -->
+    <div class="month">
+      <h2>August 2023</h2>
+      <div class="calendar">
+        <div class="days-header row g-1">
+          <div class="col day">Sun</div><div class="col day">Mon</div><div class="col day">Tue</div>
+          <div class="col day">Wed</div><div class="col day">Thu</div><div class="col day">Fri</div><div class="col day">Sat</div>
+        </div>
+        <div class="row g-1">
+          <div class="col empty-day"></div><div class="col day">1</div><div class="col day">2</div>
+          <div class="col day">3</div><div class="col day">4</div><div class="col day">5</div><div class="col day">6</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">7</div><div class="col day">8</div><div class="col day">9</div>
+          <div class="col day">10</div><div class="col day">11</div><div class="col day">12</div><div class="col day">13</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">14</div><div class="col day">15</div><div class="col day">16</div>
+          <div class="col day">17</div><div class="col day">18</div><div class="col day">19</div><div class="col day">20</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day holiday"><a href="hol-ninoy.html" title="Ninoy Aquino Day (Aug 21, 2023)">21</a></div>
+          <div class="col day">22</div><div class="col day">23</div>
+          <div class="col day">24</div><div class="col day">25</div><div class="col day">26</div><div class="col day">27</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day holiday"><a href="hol-heroes.html" title="National Heroes Day (Aug 28, 2023)">28</a></div>
+          <div class="col day">29</div><div class="col day">30</div><div class="col day">31</div>
+          <div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================== SEPTEMBER =================== -->
+    <div class="month">
+      <h2>September 2023</h2>
+      <div class="calendar">
+        <div class="days-header row g-1">
+          <div class="col day">Sun</div><div class="col day">Mon</div><div class="col day">Tue</div>
+          <div class="col day">Wed</div><div class="col day">Thu</div><div class="col day">Fri</div><div class="col day">Sat</div>
+        </div>
+        <div class="row g-1">
+          <div class="col empty-day"></div><div class="col empty-day"></div><div class="col day">1</div>
+          <div class="col day">2</div><div class="col day">3</div><div class="col day">4</div><div class="col day">5</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">6</div><div class="col day">7</div><div class="col day">8</div>
+          <div class="col day">9</div><div class="col day">10</div><div class="col day">11</div><div class="col day">12</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">13</div><div class="col day">14</div><div class="col day">15</div>
+          <div class="col day">16</div><div class="col day">17</div><div class="col day">18</div><div class="col day">19</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">20</div><div class="col day">21</div><div class="col day">22</div>
+          <div class="col day">23</div><div class="col day">24</div><div class="col day">25</div><div class="col day">26</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">27</div><div class="col day">28</div><div class="col day">29</div>
+          <div class="col day">30</div><div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================== OCTOBER =================== -->
+    <div class="month">
+      <h2>October 2023</h2>
+      <div class="calendar">
+        <div class="days-header row g-1">
+          <div class="col day">Sun</div><div class="col day">Mon</div><div class="col day">Tue</div>
+          <div class="col day">Wed</div><div class="col day">Thu</div><div class="col day">Fri</div><div class="col day">Sat</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">1</div><div class="col day">2</div><div class="col day">3</div>
+          <div class="col day">4</div><div class="col day">5</div><div class="col day">6</div><div class="col day">7</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">8</div><div class="col day">9</div><div class="col day">10</div>
+          <div class="col day">11</div><div class="col day">12</div><div class="col day">13</div><div class="col day">14</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">15</div><div class="col day">16</div><div class="col day">17</div>
+          <div class="col day">18</div><div class="col day">19</div><div class="col day">20</div><div class="col day">21</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">22</div><div class="col day">23</div><div class="col day">24</div>
+          <div class="col day">25</div><div class="col day">26</div><div class="col day">27</div><div class="col day">28</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">29</div><div class="col day">30</div><div class="col day">31</div>
+          <div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================== NOVEMBER =================== -->
+    <div class="month">
+      <h2>November 2023</h2>
+      <div class="calendar">
+        <div class="days-header row g-1">
+          <div class="col day">Sun</div><div class="col day">Mon</div><div class="col day">Tue</div>
+          <div class="col day">Wed</div><div class="col day">Thu</div><div class="col day">Fri</div><div class="col day">Sat</div>
+        </div>
+        <div class="row g-1">
+          <div class="col empty-day"></div><div class="col empty-day"></div>
+          <div class="col day holiday"><a href="hol-allsaints.html" title="All Saints’ Day (Nov 1, 2023)">1</a></div>
+          <div class="col day holiday"><a href="hol-allsouls.html" title="All Souls’ Day (Nov 2, 2023)">2</a></div>
+          <div class="col day">3</div><div class="col day">4</div><div class="col day">5</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">6</div><div class="col day">7</div><div class="col day">8</div>
+          <div class="col day">9</div><div class="col day">10</div><div class="col day">11</div><div class="col day">12</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">13</div><div class="col day">14</div><div class="col day">15</div>
+          <div class="col day">16</div><div class="col day">17</div><div class="col day">18</div><div class="col day">19</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">20</div><div class="col day">21</div><div class="col day">22</div>
+          <div class="col day">23</div><div class="col day">24</div><div class="col day">25</div><div class="col day">26</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">27</div><div class="col day">28</div><div class="col empty-day"></div>
+          <div class="col day">29</div><div class="col day holiday"><a href="hol-bonifacio.html" title="Bonifacio Day (Nov 30, 2023)">30</a></div>
+          <div class="col empty-day"></div><div class="col empty-day"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =================== DECEMBER =================== -->
+    <div class="month">
+      <h2>December 2023</h2>
+      <div class="calendar">
+        <div class="days-header row g-1">
+          <div class="col day">Sun</div><div class="col day">Mon</div><div class="col day">Tue</div>
+          <div class="col day">Wed</div><div class="col day">Thu</div><div class="col day">Fri</div><div class="col day">Sat</div>
+        </div>
+        <div class="row g-1">
+          <div class="col empty-day"></div><div class="col empty-day"></div><div class="col day">1</div>
+          <div class="col day">2</div><div class="col day">3</div><div class="col day">4</div><div class="col day">5</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">6</div><div class="col day">7</div>
+          <div class="col day holiday"><a href="hol-immaculate.html" title="Immaculate Conception (Dec 8, 2023)">8</a></div>
+          <div class="col day">9</div><div class="col day">10</div><div class="col day">11</div><div class="col day">12</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">13</div><div class="col day">14</div><div class="col day">15</div>
+          <div class="col day">16</div><div class="col day">17</div><div class="col day">18</div><div class="col day">19</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">20</div><div class="col day">21</div><div class="col day">22</div>
+          <div class="col day">23</div>
+          <div class="col day holiday"><a href="hol-christmas.html" title="Christmas Day (Dec 25, 2023)">25</a></div>
+          <div class="col day">26</div><div class="col day">27</div>
+        </div>
+        <div class="row g-1">
+          <div class="col day">28</div><div class="col day">29</div>
+          <div class="col day holiday"><a href="hol-rizal.html" title="Rizal Day (Dec 30, 2023)">30</a></div>
+          <div class="col day">31</div><div class="col empty-day"></div><div class="col empty-day"></div><div class="col empty-day"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Legend -->
+    <div class="legend my-4">
+      <h3>Holiday Legend (2023)</h3>
+      <ul class="mb-0">
+        <li><strong>Jan 1</strong> – New Year’s Day</li>
+        <li><strong>Apr 6</strong> – Maundy Thursday</li>
+        <li><strong>Apr 7</strong> – Good Friday</li>
+        <li><strong>Apr 10</strong> – Araw ng Kagitingan (Observed)</li>
+        <li><strong>May 1</strong> – Labor Day</li>
+        <li><strong>Jun 12</strong> – Independence Day</li>
+        <li><strong>Aug 21</strong> – Ninoy Aquino Day (Special)</li>
+        <li><strong>Aug 28</strong> – National Heroes Day</li>
+        <li><strong>Nov 1</strong> – All Saints’ Day (Special)</li>
+        <li><strong>Nov 2</strong> – All Souls’ Day (Special)</li>
+        <li><strong>Nov 30</strong> – Bonifacio Day</li>
+        <li><strong>Dec 8</strong> – Immaculate Conception (Special)</li>
+        <li><strong>Dec 25</strong> – Christmas Day</li>
+        <li><strong>Dec 30</strong> – Rizal Day</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Bootstrap JS bundle (for modal if needed) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Modal: we will display fetched holiday page content here -->
+  <div class="modal fade" id="holidayModal" tabindex="-1" aria-labelledby="holidayModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="holidayModalLabel">Holiday</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="holidayModalBody">
+          <!-- Fetched holiday content will be injected here -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const modalEl = document.getElementById('holidayModal');
+      const modal = new bootstrap.Modal(modalEl);
+      const modalLabel = document.getElementById('holidayModalLabel');
+      const modalBody = document.getElementById('holidayModalBody');
+
+      // Attach click handlers to holiday links (delegation)
+      document.querySelectorAll('.day.holiday a').forEach(a => {
+        a.addEventListener('click', async (e) => {
+          e.preventDefault();
+          const url = a.getAttribute('href');
+          const titleAttr = a.getAttribute('title') || a.textContent;
+          modalLabel.textContent = titleAttr;
+
+          try {
+            // try to fetch the holiday page's HTML
+            const resp = await fetch(url, {cache: "no-store"});
+            if (!resp.ok) throw new Error('Network response not ok');
+            const html = await resp.text();
+
+            // Parse returned HTML and attempt to extract main card or body content
+            const parser = new DOMParser();
+            const doc = parser.parseFromString(html, 'text/html');
+            let content = '';
+
+            // Prefer element with class .card (our holiday pages use .card), else use <body>
+            const card = doc.querySelector('.card');
+            if (card) {
+              content = card.innerHTML;
+            } else {
+              // fallback: grab the inner content of <body>
+              content = doc.body ? doc.body.innerHTML : html;
+            }
+
+            // Clean relative links / images so they load in modal same folder
+            // (no modification needed if pages/images are in same folder)
+            modalBody.innerHTML = content;
+
+            // show bootstrap modal
+            modal.show();
+          } catch (err) {
+            // if fetch fails (local file or other), show fallback with link
+            modalBody.innerHTML = `<p>Could not load holiday content automatically.</p>
+                                   <p><a href="${url}" target="_blank" rel="noopener">Open holiday page in a new tab</a></p>`;
+            modal.show();
+          }
+        });
+      });
+
+      // Optional: also allow clicking the holiday cell itself (if user clicks outside the <a>)
+      document.querySelectorAll('.day.holiday').forEach(cell => {
+        cell.addEventListener('click', (e) => {
+          // if click target was the anchor, anchor handler will handle it
+          if (e.target.tagName.toLowerCase() === 'a') return;
+          const a = cell.querySelector('a');
+          if (a) a.click();
+        });
+      });
+    });
+  </script>
+</body>
+</html>
